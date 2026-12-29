@@ -57,7 +57,4 @@ Compare [what the equipment needs](https://github.com/NexusCommons/Equipment-Int
 
 <sub>[What NEXUS stands for](https://github.com/NexusCommons/.github/blob/main/profile/WORDMARK.md)</sub>
 
-<p><sub>Supported by</sub> &nbsp;<a href="https://github.com/FortneyManufacturingLLC"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NexusCommons/.github/afbee875a2316f5a5e04f1eac4d780aa15248612/profile/assets/fortney-dark.svg">
-<img src="https://raw.githubusercontent.com/NexusCommons/.github/afbee875a2316f5a5e04f1eac4d780aa15248612/profile/assets/fortney-light.svg" alt="FortneyMFG" width="120" align="middle">
-</picture></a></p>
+<p>Supported by &nbsp;<a href="https://github.com/FortneyManufacturingLLC"><img src="https://raw.githubusercontent.com/FortneyManufacturingLLC/branding/83a5fd22ff1e28d90a318a4a1d4e7f88678edede/fortney-manufacturing/logos/current/fortneymfg-wordmark-color.svg" alt="FortneyMFG" width="156" align="middle"></a></p>
