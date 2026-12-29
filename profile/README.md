@@ -1,7 +1,7 @@
-<p><picture>
+<p><a href="https://raw.githubusercontent.com/NexusCommons/.github/main/profile/assets/sequence.svg?replay=once2" title="Replay the animation"><picture>
 <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/NexusCommons/.github/main/profile/assets/assembled.svg">
-<img src="https://raw.githubusercontent.com/NexusCommons/.github/main/profile/assets/sequence.svg" alt="Nexus Commons, supported by FortneyMFG">
-</picture></p>
+<img src="https://raw.githubusercontent.com/NexusCommons/.github/main/profile/assets/sequence.svg?v=once2" alt="Nexus Commons, supported by FortneyMFG">
+</picture></a></p>
 
 **Adding hardware shouldn't mean adding another app.**
 
@@ -55,4 +55,9 @@ Compare [what the equipment needs](https://github.com/NexusCommons/Equipment-Int
 
 ---
 
-<sub>[What NEXUS stands for](https://github.com/NexusCommons/.github/blob/main/profile/WORDMARK.md) · Supported by [FortneyMFG](https://github.com/FortneyManufacturingLLC)</sub>
+<sub>[What NEXUS stands for](https://github.com/NexusCommons/.github/blob/main/profile/WORDMARK.md)</sub>
+
+<p><sub>Supported by</sub> &nbsp;<a href="https://github.com/FortneyManufacturingLLC"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NexusCommons/.github/main/profile/assets/fortney-dark.svg">
+<img src="https://raw.githubusercontent.com/NexusCommons/.github/main/profile/assets/fortney-light.svg" alt="FortneyMFG" width="120" align="middle">
+</picture></a></p>

@@ -1,9 +1,9 @@
 [← Nexus Commons](https://github.com/NexusCommons)
 
-<p><picture>
-<source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/NexusCommons/.github/main/profile/assets/network-still.svg">
-<img src="https://raw.githubusercontent.com/NexusCommons/.github/main/profile/assets/network.svg" alt="Operators, hardware builders and developers form the Nexus Commons N">
-</picture></p>
+<p><a href="https://raw.githubusercontent.com/NexusCommons/.github/main/profile/assets/network.svg?replay=once2" title="Replay the animation"><picture>
+<source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/NexusCommons/.github/main/profile/assets/network-still.svg?v=once2">
+<img src="https://raw.githubusercontent.com/NexusCommons/.github/main/profile/assets/network.svg?v=once2" alt="Operators, hardware builders and developers form the Nexus Commons N">
+</picture></a></p>
 
 ## What NEXUS stands for
 
@@ -21,4 +21,4 @@ Here's how we'd like that to work for a planter with independently controlled se
 
 The same idea applies in a sim rig. A seat effect and a wheel display can use the same telemetry, so you only have to connect the sim once.
 
-[Watch the full wordmark assemble](https://github.com/NexusCommons)
+[Replay the animation](https://raw.githubusercontent.com/NexusCommons/.github/main/profile/assets/network.svg?replay=once2)
