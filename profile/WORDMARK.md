@@ -1,0 +1,24 @@
+[← Nexus Commons](https://github.com/NexusCommons)
+
+<p><picture>
+<source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/NexusCommons/.github/main/profile/assets/network-still.svg">
+<img src="https://raw.githubusercontent.com/NexusCommons/.github/main/profile/assets/network.svg" alt="Operators, hardware builders and developers form the Nexus Commons N">
+</picture></p>
+
+## What NEXUS stands for
+
+The **N** comes together in three pieces. Operators know where the work gets awkward. Hardware builders know how to connect the equipment. Developers turn those connections into features other people can use. Sometimes all three are the same person.
+
+Here's how we'd like that to work for a planter with independently controlled sections.
+
+| Principle | In the field |
+| --- | --- |
+| **N**etwork | A farmer shares the section layout, a builder documents the controller and a developer writes the plugin. |
+| **E**xtensibility | The plugin adds support for that controller without a fork of the guidance app. |
+| e**X**change | The plugin reads position and coverage data and reports which sections are on. |
+| **U**nification | The operator sees section status right on the guidance map. |
+| **S**implicity | The operator sets up the field once. |
+
+The same idea applies in a sim rig. A seat effect and a wheel display can use the same telemetry, so you only have to connect the sim once.
+
+[Watch the full wordmark assemble](https://github.com/NexusCommons)
