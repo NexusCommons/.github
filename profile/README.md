@@ -1,6 +1,6 @@
-<p><a href="https://raw.githubusercontent.com/NexusCommons/.github/main/profile/assets/sequence.svg?replay=once2" title="Replay the animation"><picture>
-<source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/NexusCommons/.github/main/profile/assets/assembled.svg">
-<img src="https://raw.githubusercontent.com/NexusCommons/.github/main/profile/assets/sequence.svg?v=once2" alt="Nexus Commons, supported by FortneyMFG">
+<p><a href="https://raw.githubusercontent.com/NexusCommons/.github/afbee875a2316f5a5e04f1eac4d780aa15248612/profile/assets/sequence.svg?replay=once2" title="Replay the animation"><picture>
+<source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/NexusCommons/.github/afbee875a2316f5a5e04f1eac4d780aa15248612/profile/assets/assembled.svg">
+<img src="https://raw.githubusercontent.com/NexusCommons/.github/afbee875a2316f5a5e04f1eac4d780aa15248612/profile/assets/sequence.svg" alt="Nexus Commons, supported by FortneyMFG">
 </picture></a></p>
 
 **Adding hardware shouldn't mean adding another app.**
@@ -11,15 +11,15 @@ Nexus Commons brings farmers, sim racers, hardware builders and developers toget
 <tr>
 <td width="50%" valign="top">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NexusCommons/.github/main/profile/assets/AgOpenNexus-Dark-bg.svg">
-<img src="https://raw.githubusercontent.com/NexusCommons/.github/main/profile/assets/AgOpenNexus-Light-bg.svg" width="226" alt="AgOpenNexus">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NexusCommons/.github/afbee875a2316f5a5e04f1eac4d780aa15248612/profile/assets/AgOpenNexus-Dark-bg.svg">
+<img src="https://raw.githubusercontent.com/NexusCommons/.github/afbee875a2316f5a5e04f1eac4d780aa15248612/profile/assets/AgOpenNexus-Light-bg.svg" width="226" alt="AgOpenNexus">
 </picture>
 <p>Guidance, autosteer, section control and rate control in one cab display. A boundary you map once should work for both planting and spraying.</p>
 </td>
 <td width="50%" valign="top">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NexusCommons/.github/main/profile/assets/OpenRigNexus-Dark-bg.svg">
-<img src="https://raw.githubusercontent.com/NexusCommons/.github/main/profile/assets/OpenRigNexus-Light-bg.svg" width="235" alt="OpenRigNexus">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NexusCommons/.github/afbee875a2316f5a5e04f1eac4d780aa15248612/profile/assets/OpenRigNexus-Dark-bg.svg">
+<img src="https://raw.githubusercontent.com/NexusCommons/.github/afbee875a2316f5a5e04f1eac4d780aa15248612/profile/assets/OpenRigNexus-Light-bg.svg" width="235" alt="OpenRigNexus">
 </picture>
 <p>Rig controls, audio and tactile feedback in one Windows app. Switching cars should load your wheel settings and seat effects together.</p>
 </td>
@@ -58,6 +58,6 @@ Compare [what the equipment needs](https://github.com/NexusCommons/Equipment-Int
 <sub>[What NEXUS stands for](https://github.com/NexusCommons/.github/blob/main/profile/WORDMARK.md)</sub>
 
 <p><sub>Supported by</sub> &nbsp;<a href="https://github.com/FortneyManufacturingLLC"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NexusCommons/.github/main/profile/assets/fortney-dark.svg">
-<img src="https://raw.githubusercontent.com/NexusCommons/.github/main/profile/assets/fortney-light.svg" alt="FortneyMFG" width="120" align="middle">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NexusCommons/.github/afbee875a2316f5a5e04f1eac4d780aa15248612/profile/assets/fortney-dark.svg">
+<img src="https://raw.githubusercontent.com/NexusCommons/.github/afbee875a2316f5a5e04f1eac4d780aa15248612/profile/assets/fortney-light.svg" alt="FortneyMFG" width="120" align="middle">
 </picture></a></p>
